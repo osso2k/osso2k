@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hello Fellow Developer 👋
 
-<!--
-**osso2k/osso2k** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Software Engineering student and Full Stack Developer who enjoys turning ideas into real products.
 
-Here are some ideas to get you started:
+- 🔭 I’m currently working on Forkymarket, An AI-powered cryptocurrency marketplace that delivers data-backed market insights to help users make informed trading decisions.
+  
+- 🌱 I’m currently learning Devops, tools like Docker, CI/CD and AWS services
+  
+- 📫 How to reach me: [Linkedin](https://www.linkedin.com/in/ossoble-ali/) - [Email](ossobleali1@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+Languages: TypeScript, Python, C++.
+Frameworks: React, Node, Express, Next.
+Technologies: Postgresql, MongoDB, Docker, TailwindCSS.
+
+## More
+
+Beyond coding, I enjoy football, chess, and the gym.
+
+I'm always open to internship opportunities, collaborations, and connecting with other developers!
