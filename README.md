@@ -9,7 +9,7 @@ I'm a Software Engineering student and Full Stack Developer who enjoys turning i
 - 📫 How to reach me: [Linkedin](https://www.linkedin.com/in/ossoble-ali/) - [Email](ossobleali1@gmail.com)
 
 ## Tech Stack
-Languages: TypeScript, Python, C++.
+Languages: TypeScript, Python, C++.\n
 Frameworks: React, Node, Express, Next.
 Technologies: Postgresql, MongoDB, Docker, TailwindCSS.
 
