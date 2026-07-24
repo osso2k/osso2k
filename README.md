@@ -16,6 +16,6 @@ I'm a Software Engineering student and Full Stack Developer who enjoys turning i
 
 ## More 🧸
 
-Beyond coding, I enjoy football, chess, and the gym.
+Beyond coding, I enjoy football, chess, and hitting the gym babyyy.
 
 I'm always open to internship opportunities, collaborations, and connecting with other developers!
