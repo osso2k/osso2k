@@ -10,9 +10,9 @@ I'm a Software Engineering student and Full Stack Developer who enjoys turning i
 
 ## Tech Stack
 
--**Languages:** TypeScript, Python, C++.<br>
--**Frameworks:** React, Node, Express, Next.<br>
--**Technologies:** Postgresql, MongoDB, Docker, TailwindCSS.
+**Languages:** TypeScript, Python, C++.<br>
+**Frameworks:** React, Node, Express, Next.<br>
+**Technologies:** Postgresql, MongoDB, Docker, TailwindCSS.
 
 ## More
 
