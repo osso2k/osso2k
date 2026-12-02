@@ -2,7 +2,7 @@
 
 I'm a Software Engineering student and Full Stack Developer who enjoys turning ideas into real products.
 
-- 📌 I’m currently working on Forkymarket, An AI-powered cryptocurrency marketplace that delivers data-backed market insights to help users make informed trading decisions.
+- 📌 I’m currently working on Splicetify, A SpotifyAPI game that you can play with your friends!.
   
 - 🎼 I’m currently learning Devops, tools like Docker, CI/CD and AWS services
   
